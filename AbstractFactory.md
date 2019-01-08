@@ -26,3 +26,6 @@
 - 抽象クラス
   - 抽象元号クラス: AbstractGengoFactory
 - 利用クラス: GengoClient
+
+* サンプルコード
+https://github.com/necoak/docs/tree/master/01_designpatterns/src/p01/abstractfactory
