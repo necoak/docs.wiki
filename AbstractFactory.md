@@ -1,5 +1,8 @@
 # AbstractFactory
 * 類似したオブジェクト群の生成方法をまとめて提供することで、利用用途ごとにオブジェクト群をまとめて切り替えて、類似したオブジェクトを取り扱う処理を再利用可能にすることができる。
+* FactoryMethodパターンの亜種。
+  * 具体的なFactoryMethodと生成するオブジェクト群を複数準備し、AbstractのFactoryとオブジェクト群で抽象化する。
+  * オブジェクト群の利用者は、Abstractの方を使うことで具体的なクラスを書かずに、具象クラスを用いることができ、結果としてオブジェクト群を切り替える再利用可能なクライアントとすることができる。
 
 ## 登場人物
 - オブジェクト群の抽象クラス: AbstractProduct 1, 2, 3 ...
@@ -12,4 +15,14 @@
 クラス図(TBD)
 
 ## 具体的な利用例
-TBD
+- 具象クラス
+  - 平成オブジェクト群: HeiseiGengo、HeiseiTenno
+  - 昭和オブジェクト群: SyowaGengo、SyowaTennno
+- 抽象クラス
+  - 抽象元号オブジェクト群: AbstractGengo、AbstractTennno
+- 具象生成クラス
+  - 平成生成クラス: HeiseiFactory
+  - 昭和生成クラス: SyowaFactory
+- 抽象クラス
+  - 抽象元号クラス: AbstractGengoFactory
+- 利用クラス: GengoClient
